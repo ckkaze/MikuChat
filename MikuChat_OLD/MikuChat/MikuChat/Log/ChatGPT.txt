@@ -1,0 +1,23 @@
+2023-03-29 17:14:11 2023-03-29 17:14:11 ChatGPT POST Data={
+    "text" : "提供2個信用卡客服話術：挽留客戶的信用卡申請停用"
+}
+2023-03-29 17:16:12 Catch Exception:遠端伺服器傳回一個錯誤: (400) 不正確的要求。
+2023-03-29 17:16:24 2023-03-29 17:16:24 ChatGPT POST Data={
+    "text" : "提供2個信用卡客服話術：挽留客戶的信用卡申請停用"
+}
+2023-03-29 17:16:57 Catch Exception:遠端伺服器傳回一個錯誤: (400) 不正確的要求。
+2023-03-29 17:33:07 2023-03-29 17:33:07 ChatGPT POST Data={
+    "text" : "提供2個信用卡客服話術：挽留客戶的信用卡申請停用"
+}
+2023-03-29 17:33:18 {"model":"gpt-3.5-turbo","messages":[{"role":"user","content":"提供2個信用卡客服話術：挽留客戶的信用卡申請停用"}],"temperature":1.0,"n":1,"stream":false,"stop":null,"presence_penalty":0.0,"frequency_penalty":0.0,"user":""}
+2023-03-30 08:52:46 2023-03-30 08:52:46 ChatGPT POST Data={
+    "text" : "提供2個信用卡客服話術：挽留客戶的信用卡申請停用"
+}
+2023-03-30 08:52:53 {"model":"gpt-3.5-turbo","messages":[{"role":"user","content":"提供2個信用卡客服話術：挽留客戶的信用卡申請停用"}],"temperature":1.0,"n":1,"stream":false,"stop":null,"presence_penalty":0.0,"frequency_penalty":0.0,"user":""}
+2023-03-30 08:52:53 
+2023-03-30 08:54:07 Catch Exception:要求已經中止: 無法建立 SSL/TLS 的安全通道。
+2023-03-30 08:54:13 2023-03-30 08:54:13 ChatGPT POST Data={
+    "text" : "提供2個信用卡客服話術：挽留客戶的信用卡申請停用"
+}
+2023-03-30 08:54:14 {"model":"gpt-3.5-turbo","messages":[{"role":"user","content":"提供2個信用卡客服話術：挽留客戶的信用卡申請停用"}],"temperature":1.0,"n":1,"stream":false,"stop":null,"presence_penalty":0.0,"frequency_penalty":0.0,"user":""}
+2023-03-30 08:54:14 

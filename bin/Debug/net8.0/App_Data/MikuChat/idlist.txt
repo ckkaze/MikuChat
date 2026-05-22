@@ -1,0 +1,3 @@
+﻿user,U2626a22b0950d3469647b8f1062547a5,Kaze,Y
+group,C92490b0e594cab4e59ab3d71f32edc8f,台新自建案LINE群組(測試),Y
+user,U6cfdc91fc24c88b03cdf37324e540b93,Kyle,N
