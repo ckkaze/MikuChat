@@ -18,10 +18,4 @@
     </None>
   </ItemGroup>
 
-  <ItemGroup>
-    <Compile Remove="MikuChat_OLD\**\*" />
-    <Content Remove="MikuChat_OLD\**\*" />
-    <EmbeddedResource Remove="MikuChat_OLD\**\*" />
-    <None Remove="MikuChat_OLD\**\*" />
-  </ItemGroup>
 </Project>

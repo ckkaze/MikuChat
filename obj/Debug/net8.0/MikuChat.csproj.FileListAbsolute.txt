@@ -44,7 +44,6 @@ D:\AI_WorkingArea\MikuChat\obj\Debug\net8.0\MikuChat.AssemblyInfo.cs
 D:\AI_WorkingArea\MikuChat\obj\Debug\net8.0\MikuChat.csproj.CoreCompileInputs.cache
 D:\AI_WorkingArea\MikuChat\obj\Debug\net8.0\MikuChat.MvcApplicationPartsAssemblyInfo.cs
 D:\AI_WorkingArea\MikuChat\obj\Debug\net8.0\MikuChat.MvcApplicationPartsAssemblyInfo.cache
-D:\AI_WorkingArea\MikuChat\obj\Debug\net8.0\MikuChat.sourcelink.json
 D:\AI_WorkingArea\MikuChat\obj\Debug\net8.0\MikuChat.dll
 D:\AI_WorkingArea\MikuChat\obj\Debug\net8.0\refint\MikuChat.dll
 D:\AI_WorkingArea\MikuChat\obj\Debug\net8.0\MikuChat.pdb
