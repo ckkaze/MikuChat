@@ -1,4 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Configuration;
 using MikuChat.Models;
 using MikuChat.Utility;
 using Newtonsoft.Json;
@@ -15,10 +16,24 @@ namespace MikuChat.Controllers
     [Route("api/[controller]")]
     public class MikuChatController : ControllerBase
     {
-        protected string ChannelAccessToken = "InLrBL/VW2KG06zzrG57mauC03oOtstrDMBeNMs6zNlbRyDkezjeKcCT9oS6BjfCEKqw/By5DFWZ2KsDQ10kpSq8fo2QrkXksvFy/3P9LiWEPoEhKn4U4dMzrRGh2NdI2FhBj69yVyy54bXNwe3X4AdB04t89/1O/w1cDnyilFU=";
-        protected const string Admin = "U2626a22b0950d3469647b8f1062547a5";  //KazeChiu
-        protected const string ChannelID = "1591937719";
-        protected const string ChannelSecret = "8c83f18cae84684f603d8facedddf4b3";
+        private readonly IConfiguration _configuration;
+
+        public MikuChatController(IConfiguration configuration)
+        {
+            _configuration = configuration;
+        }
+
+        protected string ChannelAccessTokenVal => _configuration["Line:ChannelAccessToken"] ?? "InLrBL/VW2KG06zzrG57mauC03oOtstrDMBeNMs6zNlbRyDkezjeKcCT9oS6BjfCEKqw/By5DFWZ2KsDQ10kpSq8fo2QrkXksvFy/3P9LiWEPoEhKn4U4dMzrRGh2NdI2FhBj69yVyy54bXNwe3X4AdB04t89/1O/w1cDnyilFU=";
+        protected string Admin => _configuration["Line:Admin"] ?? "U2626a22b0950d3469647b8f1062547a5";  //KazeChiu
+        protected string ChannelID => _configuration["Line:ChannelID"] ?? "1591937719";
+        protected string ChannelSecret => _configuration["Line:ChannelSecret"] ?? "8c83f18cae84684f603d8facedddf4b3";
+
+        protected string _channelAccessToken = null;
+        protected string ChannelAccessToken
+        {
+            get => _channelAccessToken ?? ChannelAccessTokenVal;
+            set => _channelAccessToken = value;
+        }
 
         [HttpPost]
         public async Task<IActionResult> LinePost()

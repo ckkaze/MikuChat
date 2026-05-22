@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MikuChat")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dce12d21ebabc91dc39960654febd00bfa2fb79f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3276ff70af6e24b10361b718a600a73cf375a84e")]
 [assembly: System.Reflection.AssemblyProductAttribute("MikuChat")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MikuChat")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

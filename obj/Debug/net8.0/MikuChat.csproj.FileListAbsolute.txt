@@ -75,3 +75,4 @@ D:\AI_WorkingArea\MikuChat\obj\Debug\net8.0\scopedcss\bundle\MikuChat.styles.css
 D:\AI_WorkingArea\MikuChat\obj\Debug\net8.0\MikuChat.csproj.Up2Date
 D:\AI_WorkingArea\MikuChat\obj\Debug\net8.0\MikuChat.genruntimeconfig.cache
 D:\AI_WorkingArea\MikuChat\obj\Debug\net8.0\ref\MikuChat.dll
+D:\AI_WorkingArea\MikuChat\obj\Debug\net8.0\MikuChat.sourcelink.json

@@ -1,0 +1,15 @@
+# Ignore local build outputs and tools
+bin/
+obj/
+
+# Ignore local secret files and development configs
+appsettings.Development.json
+.vs/
+.vscode/
+
+# Ignore version control and local cache databases
+.git/
+.gitattributes
+.gitignore
+*.user
+*.suo
